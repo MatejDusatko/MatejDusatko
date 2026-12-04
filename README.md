@@ -1,64 +1,57 @@
 ```text
-┌──────────────────────────────────────────────────────────────────────────┐
-│  matej@dusatko:~\$ whoami                                                 │
-│  > Matěj Dušátko (13) | Cybersecurity Enthusiast & Developer             │
-│                                                                          │
-│  matej@dusatko:~\$ cat profile.json                                       │
-│  {                                                                       │
-│    "location"  : "Prague, Czechia",                                      │
-│    "focus"     : ["Security Engineering", "QA Automation", "Systems"],   │
-│    "languages" : ["Python", "C", "C++", "Rust (basics)", "HTML/CSS"],    │
-│    "os"        : ["Linux (Ubuntu, Kali)", "macOS / UNIX basics"],        │
-│    "tryhackme" : "Borg2010",                                             │
-│    "contact"   : "matej@dusatko.org"                                     │
-│  }                                                                       │
-└──────────────────────────────────────────────────────────────────────────┘
++------------------------------------------------------------------------+
+|  matej@dusatko:~$ whoami                                               |
+|  > Matěj Dušátko | Zájemce o kyberbezpečnost a vývoj systémů           |
+|                                                                        |
+|  matej@dusatko:~$ cat profile.json                                     |
+|  {                                                                     |
+|    "location": "Prague, Czechia",                                      |
+|    "focus": ["Security Engineering", "QA Automation", "Systems"],      |
+|    "languages": ["Python", "C", "C++", "Rust (basics)", "HTML/CSS"],   |
+|    "os": ["Linux", "macOS / UNIX"],                                    |
+|    "tryhackme": "Borg2010"                                             |
+|  }                                                                     |
++------------------------------------------------------------------------+
 ```
 
-### O mně
-Jsem 13letý vývojář a nadšenec do kybernetické bezpečnosti z Prahy. Zajímá mě, jak systémy fungují pod kapotou – od nízkoúrovňového programování v C/C++ a Rustu přes kryptografii až po hledání zranitelností a automatizaci testování. Aktivně se účastním národních soutěží a víkendových hackathonů.
+## O mně
 
----
+Zajímá mě, jak systémy fungují pod kapotou: od nízkoúrovňového programování v jazycích C, C++ a Rust přes kryptografii a síťové protokoly až po analýzu zranitelností a automatizaci testování.
 
-### Soutěže a úspěchy
-* **Národní soutěž ČR v kybernetické bezpečnosti (Kybersoutěž)** – Postup do 3. (výběrového) kola v celostátní konkurenci.
-* **Hack Club Haven (Prague)** – Účast na víkendovém hackathonu; vývoj funkčního projektu v týmu pod časovým tlakem.
-* **TryHackMe (`Borg2010`)** – Každodenní praktický trénink zaměřený na architekturu systémů, sítě, webovou bezpečnost a ofenzivní i defenzivní techniky.
+## Soutěže a aktivity
 
----
+* **Národní soutěž v kybernetické bezpečnosti** – dle předchozího zadání postup do 3. kola.
+* **Hack Club Haven (Prague)** – dle předchozího zadání účast na hackathonu.
+* **TryHackMe (`Borg2010`)** – praktický trénink v oblasti bezpečnosti, sítí a webových aplikací.
 
-### Certifikace (TryHackMe)
-* **AI Security** – Bezpečnost modelů umělé inteligence, prompt injection a ochrana AI systémů.
-* **Cyber Security 101** – Základy ofenzivní i defenzivní bezpečnosti, práce v Linuxu a síťová analýza.
-* **Pre Security** – Síťové protokoly, architektura webu a základy operačních systémů.
-* *Aktuálně studuji:* **Security Engineer** & **Jr Penetration Tester** (včetně modulu *OWASP Top 10*).
+## Studijní zaměření a kurzy
 
----
+* **AI Security**
+* **Cyber Security 101**
+* **Pre Security**
+* **Aktuální směr:** Security Engineer a Jr Penetration Tester (včetně tématu OWASP Top 10).
 
-### Technické dovednosti
+## Technické dovednosti
 
-| Kategorie | Technologie a znalosti |
+| Kategorie | Technologie a oblasti |
 | :--- | :--- |
-| **Programovací jazyky** | Python (automatizace, skriptování, práce s daty), C, C++, Rust (základy), HTML/CSS |
-| **Kyberbezpečnost** | OWASP Top 10, enumerace a analýza zranitelností, základy kryptografie a PKI |
-| **Systémy a nástroje** | Linux (Ubuntu, Kali, Bash), Git & GitHub, Docker, virtuální stroje, Browser DevTools |
+| **Jazyky** | Python, C, C++, Rust (základy), HTML/CSS |
+| **Bezpečnost** | OWASP Top 10, základy kryptografie, práce se sítěmi |
+| **Nástroje a OS** | Linux, Git a GitHub, základy práce s kontejnery a virtualizací |
 
----
+## Projekty
 
-### Vybrané projekty
-* **[Slime-game](https://github.com)** – Týmová webová hra napsaná v HTML/JS, vytvořená během hackathonu.
-* **[a-plant-software](https://github.com)** – Software pro monitoring a upozorňování na potřeby rostlin.
-* *Připravuji:* **web-qa-auditor** (automatizovaná kontrola HTTP hlaviček a odkazů v Pythonu) a **ssl-cert-monitor** (kontrola expirace TLS certifikátů).
+* **Slime-game** – webový projekt z hackathonu (HTML/JS).
+* **a-plant-software** – nástroj pro sledování potřeb rostlin.
+* **Plánované nástroje:** `web-qa-auditor` a `ssl-cert-monitor`.
 
----
+## Cíle
 
-### Aktuální cíle
-1. Dokončit cestu **Security Engineer** na TryHackMe a prohloubit znalosti nízkoúrovňové bezpečnosti v C/C++ a Rustu.
-2. Vytvořit sadu vlastních open-source nástrojů pro QA testování a bezpečnostní audit webů.
-3. Získat první praktické zkušenosti na letní stáži / brigádě v oblasti **QA testování** nebo **IT podpory a skriptování**.
+* Dokončit zvolené studijní cesty na TryHackMe a prohloubit praxi v C, C++ a Rustu.
+* Publikovat funkční open-source nástroje pro QA a bezpečnostní kontroly.
+* Získat další praktické zkušenosti v oblasti QA, skriptování nebo správy systémů.
 
----
+## Odkazy
 
-### Odkazy a kontakt
-* **TryHackMe:** [https://tryhackme.com](https://tryhackme.com)
-* **E-mail:** [matej@dusatko.org](mailto:matej@dusatko.org)
+* **TryHackMe:** [https://tryhackme.com](https://tryhackme.com) (účet `Borg2010`)
+* **Kontakt:** [matej@dusatko.org](mailto:matej@dusatko.org)
