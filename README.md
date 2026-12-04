@@ -37,5 +37,5 @@ Jsem zájemce o kyberbezpečnost a vývoj systémů (lokalita: Prague, Czechia).
 
 ## Odkazy
 
-* **TryHackMe:** https://tryhackme.com (účet `Borg2010`)
+* **TryHackMe:** [https://tryhackme.com](https://tryhackme.com/p/Borg2010) (účet `Borg2010`)
 * **Kontakt:** matej@dusatko.org
