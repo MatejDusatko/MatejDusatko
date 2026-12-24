@@ -21,7 +21,7 @@ Jsem zájemce o kyberbezpečnost a vývoj systémů (lokalita: Prague, Czechia).
 | :--- | :--- |
 | **Jazyky** | Python, C (základy), C++ (základy), Rust (základy), HTML/CSS |
 | **Bezpečnost** | OWASP Top 10, základy kryptografie, práce se sítěmi |
-| **Nástroje a OS** | Linux, Git a GitHub, základy práce s kontejnery a virtualizací, macOS / UNIX |
+| **Nástroje a OS** | Linux, Git a GitHub, základy práce s kontejnery a virtualizací, |
 
 ## Projekty
 
