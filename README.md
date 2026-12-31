@@ -1,41 +1,61 @@
-## O mně
+<div align="center">
 
-Jsem zájemce o kyberbezpečnost a vývoj systémů (lokalita: Prague, Czechia). Zajímá mě, jak systémy fungují pod kapotou: od nízkoúrovňového programování v jazycích C, C++ a Rust přes kryptografii a síťové protokoly až po analýzu zranitelností a automatizaci testování.
+# Hi, I'm Matěj Dušátko 👋
 
-## Soutěže a aktivity
+**Systems development · Software projects · Prague, Czechia**
 
-* **Národní soutěž v kybernetické bezpečnosti** – postup do 3. kola.
-* **Hack Club Haven (Prague)** – účast na hackathonu.
-* **TryHackMe (`Borg2010`)** – praktický trénink v oblasti bezpečnosti, sítí a webových aplikací.
+[GitHub](https://github.com/MatejDusatko) · [TryHackMe](https://tryhackme.com/p/Borg2010) · [Email](mailto:matej@dusatko.org)
 
-## Studijní zaměření a kurzy
+</div>
 
-* **AI Security**
-* **Cyber Security 101**
-* **Pre Security**
-* **Aktuální směr:** Security Engineer a Jr Penetration Tester (včetně tématu OWASP Top 10).
+---
 
-## Technické dovednosti
+## About me
 
-| Kategorie | Technologie a oblasti |
-| :--- | :--- |
-| **Jazyky** | Python, C (základy), C++ (základy), Rust (základy), HTML/CSS |
-| **Bezpečnost** | OWASP Top 10, základy kryptografie, práce se sítěmi |
-| **Nástroje a OS** | Linux, Git a GitHub, základy práce s kontejnery a virtualizací, |
+I'm based in Prague, Czechia, and interested in systems development and cybersecurity. I enjoy learning how software works under the hood, from C, C++ and Rust to networking and cryptography.
 
-## Projekty
+## Projects
 
-* **Slime-game** – webový projekt z hackathonu (HTML/JS).
-* **a-plant-software** – nástroj pro sledování potřeb rostlin.
-* **Plánované nástroje:** `web-qa-auditor` a `ssl-cert-monitor`.
+| Project | Description |
+| --- | --- |
+| [Slime-game](https://github.com/MatejDusatko/Slime-game) | A web game built with HTML and JavaScript during a hackathon. |
+| [Plant Care](https://github.com/MatejDusatko/a-plant-software) | A plant monitoring dashboard with a Rust server, ESP32 sensors, and an OLED display. |
 
-## Cíle
+**Planned projects:** `web-qa-auditor` and `ssl-cert-monitor`.
 
-* Dokončit zvolené studijní cesty na TryHackMe a prohloubit praxi v C, C++ a Rustu.
-* Publikovat funkční open-source nástroje pro QA a bezpečnostní kontroly.
-* Získat další praktické zkušenosti v oblasti QA, skriptování nebo správy systémů.
+## Skills
 
-## Odkazy
+| Area | Technologies and interests |
+| --- | --- |
+| Languages | Python, HTML, CSS, beginner-level C, C++ and Rust |
+| Systems | Linux, Git, GitHub, introductory containers and virtualization |
+| Other interests | Networking, cryptography and OWASP Top 10 |
 
-* **TryHackMe:** [https://tryhackme.com](https://tryhackme.com/p/Borg2010) (účet `Borg2010`)
-* **Kontakt:** matej@dusatko.org
+## Activities and learning
+
+- Advanced to the third round of the National Cybersecurity Competition.
+- Attended Hack Club Haven in Prague.
+- Learning on [TryHackMe as Borg2010](https://tryhackme.com/p/Borg2010).
+
+**Courses and study paths**
+
+- AI Security
+- Cyber Security 101
+- Pre Security
+
+My current career interests include Security Engineer and Junior Penetration Tester roles.
+
+## Goals
+
+- Complete my selected TryHackMe learning paths.
+- Build more practical experience with C, C++ and Rust.
+- Publish useful open-source tools for quality assurance.
+- Gain more experience in QA, scripting and systems administration.
+
+---
+
+<div align="center">
+
+**Get in touch** · [matej@dusatko.org](mailto:matej@dusatko.org) · [TryHackMe](https://tryhackme.com/p/Borg2010)
+
+</div>
