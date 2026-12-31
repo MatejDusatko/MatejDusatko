@@ -59,3 +59,7 @@ My current career interests include Security Engineer and Junior Penetration Tes
 **Get in touch** · [matej@dusatko.org](mailto:matej@dusatko.org) · [TryHackMe](https://tryhackme.com/p/Borg2010)
 
 </div>
+
+## AI assistance
+
+AI tools were used for some parts of this repository, including documentation or code. I apologize for not making that clear earlier.
