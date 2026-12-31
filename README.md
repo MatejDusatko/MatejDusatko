@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Matěj Dušátko 👋
+# Hi, I'm Matěj Dušátko 
 
 **Systems development · Software projects · Prague, Czechia**
 
